@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <circle cx="40" cy="40" r="38" fill="#28a745" stroke="#fff" stroke-width="2"/>
+  <path d="M40 15 L42 25 L50 22 L44 30 L55 32 L45 36 L50 45 L40 40 L30 45 L35 36 L25 32 L36 30 L30 22 L38 25 Z" fill="#fff"/>
+  <circle cx="40" cy="52" r="8" fill="#fff"/>
+  <rect x="38" y="58" width="4" height="10" fill="#fff" rx="2"/>
+  <text x="40" y="70" font-family="Arial" font-size="8" fill="#28a745" text-anchor="middle" font-weight="bold">RECIPE</text>
+</svg>
+
